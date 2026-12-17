@@ -1,0 +1,48 @@
+{
+  "before_size": [
+    1000,
+    640
+  ],
+  "after_size": [
+    1000,
+    640
+  ],
+  "canvas_size": [
+    1000,
+    640
+  ],
+  "size_changed": false,
+  "changed_pixels": 41827,
+  "total_pixels": 640000,
+  "change_percent": 6.53546875,
+  "boxes": [
+    {
+      "left": 540,
+      "top": 312,
+      "right": 576,
+      "bottom": 360,
+      "changed_pixels": 544,
+      "page_percent": 0.08499999999999999,
+      "severity": "Medium"
+    },
+    {
+      "left": 504,
+      "top": 372,
+      "right": 816,
+      "bottom": 432,
+      "changed_pixels": 13827,
+      "page_percent": 2.16046875,
+      "severity": "High"
+    },
+    {
+      "left": 504,
+      "top": 456,
+      "right": 792,
+      "bottom": 576,
+      "changed_pixels": 27456,
+      "page_percent": 4.29,
+      "severity": "High"
+    }
+  ],
+  "ignore_noise_threshold": 30
+}

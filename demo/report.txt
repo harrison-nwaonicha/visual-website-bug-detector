@@ -1,0 +1,23 @@
+VISUAL WEBSITE BUG DETECTOR
+===========================
+
+A clear visual change was found. Check every red box.
+
+Changed: 6.54% of the picture
+Changed pixels: 41,827 of 640,000
+Changed areas: 3
+Before size: 1000 x 640
+After size: 1000 x 640
+Ignore-noise threshold: 30 of 255
+
+RED BOXES
+---------
+1. Medium size, x=540, y=312, width=36, height=48, changed pixels=544 (0.08% of page)
+2. High size, x=504, y=372, width=312, height=60, changed pixels=13,827 (2.16% of page)
+3. High size, x=504, y=456, width=288, height=120, changed pixels=27,456 (4.29% of page)
+
+HOW TO READ THIS
+----------------
+A red box means pixels changed. It does not prove there is a bug.
+A person must look and decide: good change, bad change, or normal change.
+This is pixel comparison, not AI.

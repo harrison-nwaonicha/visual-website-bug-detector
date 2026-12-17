@@ -1,0 +1,25 @@
+# One small server, company mode. Read deploy/RUNBOOK.md first:
+# this alone is NOT safe to expose to the internet. Put a reverse proxy
+# with HTTPS in front, create accounts, and keep backups.
+services:
+  visual-qa:
+    build: .
+    container_name: visual-qa
+    restart: unless-stopped
+    environment:
+      VISUAL_QA_MODE: company
+      VISUAL_QA_HOST: 0.0.0.0
+      VISUAL_QA_PORT: "8765"
+      VISUAL_QA_DATA_DIR: /data
+      VISUAL_QA_WORKERS: "2"
+      VISUAL_QA_MAX_UPLOAD_MB: "25"
+      VISUAL_QA_NO_BROWSER: "1"
+    ports:
+      # Localhost only by default: a reverse proxy on the same server
+      # forwards to it. Change to "8765:8765" only on a trusted network.
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - visual-qa-data:/data
+
+volumes:
+  visual-qa-data:

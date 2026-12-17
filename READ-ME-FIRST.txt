@@ -1,0 +1,17 @@
+VISUAL WEBSITE BUG DETECTOR - PC TEST
+
+1. Double-click START-HERE.bat in this folder.
+2. Keep the black window open. Your browser should open the tool.
+3. Before screenshot: choose TEST-PICTURES\1-before.png
+4. After screenshot: choose TEST-PICTURES\2-after.png
+5. Press RUN THE CHECK.
+
+You should see numbered boxes around what changed, a before/after slider,
+a heatmap and a report. Those two pictures are only a test example.
+After that, you can use any two real screenshots.
+
+Python must already be on the PC. START-HERE.bat does not install Python.
+It looks for "py" first, then "python". If Pillow is missing, it installs
+Pillow from requirements.txt (Pillow>=10,<12), so the first start needs internet.
+If Windows says Python was not found, or opens Microsoft Store, stop and
+tell Muse exactly what you see. Do not keep clicking.

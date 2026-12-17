@@ -1,0 +1,15 @@
+# Real data and local junk never go into the image.
+.git
+__pycache__
+*.pyc
+runs
+website-baselines
+watch-folder
+logs
+data
+*.db
+*.db-wal
+*.db-shm
+*.zip
+.env
+*.bat
